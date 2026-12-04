@@ -146,3 +146,4 @@ Jika ada pertanyaan atau butuh bantuan dalam pengaturan, silakan buat **Issue** 
 ---
 
 *Undangan Perayaan Natal 2026 — PKUK Gunung Bais, PT. PP. London Sumatra Indonesia Tbk.*
+*© 2026 Yohanes Adi Prasetya. Crafted with ♡ and lots of ☕*
